@@ -1,16 +1,6 @@
-# Dependencies and generated output
 node_modules/
-client/node_modules/
-client/dist/
-
-# Local configuration and secrets
-server/.env
+dist/
 .env
-.env.*
-!server/.env.example
-
-# Logs and editor files
+spark/output/
+__pycache__/
 *.log
-.vscode/
-.idea/
-.DS_Store
